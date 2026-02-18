@@ -62,7 +62,9 @@ TIMEZONE=${TIMEZONE:-America/New_York}
 echo ""
 echo -e "${GREEN}Creating directory structure...${NC}"
 
-CLAUDE_DIR="$HOME/.claude"
+CURRENT_DIR="$(pwd)"
+
+CLAUDE_DIR="$CURRENT_DIR/.claude"
 mkdir -p "$CLAUDE_DIR"
 mkdir -p "$CLAUDE_DIR/contacts"
 mkdir -p "$CLAUDE_DIR/commands"
